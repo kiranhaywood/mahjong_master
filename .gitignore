@@ -66,3 +66,37 @@ vcpkg_installed/
 # test output & cache
 Testing/
 .cache/
+
+# Local dependencies, developer configuration and generated data
+.deps/
+_deps/
+CMakeUserPresets.json
+.DS_Store
+.vscode/
+.idea/
+.env*
+*.pem
+*.key
+.aws/
+secrets/
+credentials*
+checkpoints/
+runs/
+rollouts/
+tables/
+*.pt
+*.pth
+*.ckpt
+*.weights
+*.safetensors
+*.profraw
+*.dSYM/
+*.replay
+*.mjlog
+*.mjlog.gz
+*.rollout
+*.profdata
+*.trace/
+*.dmg
+.qtc_clangd/
+*.user
